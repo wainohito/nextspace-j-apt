@@ -1,0 +1,32 @@
+Architectures: amd64 i386
+Codename: bookworm
+Components: main
+Date: Tue, 01 Dec 2026 16:05:53 +0000
+Description: NEXTSPACE-J (Japanese NEXTSPACE desktop) for Debian bookworm
+Label: NEXTSPACE-J
+Origin: NEXTSPACE-J
+Suite: bookworm
+MD5Sum:
+ e47d736491bba108a37b6555a185cbb9              229 Release
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-amd64/Packages
+ 4a4dd3598707603b3f76a2378a4504aa               20 main/binary-amd64/Packages.gz
+ 4244e901c4d75378711a7030bf6789c0            19043 main/binary-i386/Packages
+ 3a6f930ee67cfb1858a6345493fe2d6e             5185 main/binary-i386/Packages.gz
+SHA1:
+ a863260ad7c486b2a41c35faf456691e3cdb5ca6              229 Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-amd64/Packages
+ a0fddd5458378c1bf3c10dd2f5c060d1347741ed               20 main/binary-amd64/Packages.gz
+ f8ea1cf1f404d4ea2f42218d20e1deda58a7ae3c            19043 main/binary-i386/Packages
+ 878064485e7ec07f47577e7420876f56b7238f15             5185 main/binary-i386/Packages.gz
+SHA256:
+ 0493de9d6c0604824c595530e5fa149f66d00b3933fa74db7c948670372f6582              229 Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-amd64/Packages
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec               20 main/binary-amd64/Packages.gz
+ 519fed18449e3705eff94417d21494942da08cd3ec1b30225b610271ad438807            19043 main/binary-i386/Packages
+ 927c2b5b1988691fbe86e619dd8450c75d3c3544f25a0acabe66fc4363ea849b             5185 main/binary-i386/Packages.gz
+SHA512:
+ aa0bbe573aa282a26102376114e200712afbc6115f84fda010421a9a89b6443d47087842077cc30ecb5bca09bf4d55967d530a185341057ff735ab6924c2b5e9              229 Release
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-amd64/Packages
+ 1b46b9b08d5b338be9d732a1724795b2eab63daffde377218727c90857b79fe6a47bceed495117fcde60f7339812ef75ef4c69f82dd79fb69b6cbf8006b521f2               20 main/binary-amd64/Packages.gz
+ dfe6dfece64d3e9ab632516224645899ee8eb746f8e2a77e96c1290a68aae92c6ec5cc3d89e7789ee012921b279d02c704f17584cebb4862cd588f459dc86a21            19043 main/binary-i386/Packages
+ d19c7bdd61962ad986a82a1e5df70c7c6a03317d46020099c61edc81a659fac6810e74b7101b016e02b51a43b6a7a321b55ba7a46aae34d4c0928a0992615b0f             5185 main/binary-i386/Packages.gz
