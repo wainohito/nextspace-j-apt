@@ -1,0 +1,50 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64 i386
+Codename: trixie
+Components: main
+Date: Thu, 10 Dec 2026 16:20:47 +0000
+Description: NEXTSPACE-J (Japanese NEXTSPACE desktop) for Debian trixie
+Label: NEXTSPACE-J
+Origin: NEXTSPACE-J
+Suite: trixie
+MD5Sum:
+ e857ea7d67eef55aa1ff619e0ca8d868              229 Release
+ 3db754bc1d54cedc15e0aaa669ad1c13            22177 main/binary-amd64/Packages
+ 9cf367471198fde4c619f4a6ed21b7f1             6635 main/binary-amd64/Packages.gz
+ ebcd30c8f8f11e13f011c4915e25cb0d            20549 main/binary-arm64/Packages
+ 636324a4047ad09693938d157a85b661             6398 main/binary-arm64/Packages.gz
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-i386/Packages
+ 4a4dd3598707603b3f76a2378a4504aa               20 main/binary-i386/Packages.gz
+SHA1:
+ 79b4ca6e693cc07ae3ef6e75cd36f3aac4076b3d              229 Release
+ 0ab8b8eced68dddc38cba9e6e1afcc782ad22e63            22177 main/binary-amd64/Packages
+ 95c75f8298dd216e799706ed0efdf6e01fcef38e             6635 main/binary-amd64/Packages.gz
+ 743cbe71eb9669e2149a312a188d0daf48e6b55c            20549 main/binary-arm64/Packages
+ c75ce5220dd13693a6ebe61bce2947c0b3e67ac3             6398 main/binary-arm64/Packages.gz
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-i386/Packages
+ a0fddd5458378c1bf3c10dd2f5c060d1347741ed               20 main/binary-i386/Packages.gz
+SHA256:
+ 8cd9fea4d843d900105beef4587a6423d76e7daed460c500c592e00352535b86              229 Release
+ 2a1d6d2dd48e60b9b1ab4b5348e3f839777706269c81b7c5982f18f7bb7d6306            22177 main/binary-amd64/Packages
+ 4dc54e7e765393be4fc6505c96ecc0f26afb6ab0b326a9dbf8314ae28c6cc544             6635 main/binary-amd64/Packages.gz
+ 7905405f80df22ec9a0d72c76de07fe498aecd0ae259cc956fe2369446e5b4f7            20549 main/binary-arm64/Packages
+ 7396aa4efecede19687431a4f059e8230477f2636c58fb8f22364d456e1caa66             6398 main/binary-arm64/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-i386/Packages
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec               20 main/binary-i386/Packages.gz
+SHA512:
+ a502d4ff7bf6e9d3988781f742c0d32b9b01509702a45d5c34fdd718134624c0510a00cf202fb42f3c6f22a0ff16cb066ee4f7e63ca3ef71888ec160662bde57              229 Release
+ 965a6d1d30c03b65920874a40607c1e41ef1559781b3577a576b63abee82158dfe72490c0a3068519707faeb149726c5d02bdaad08174cb25a83c34481775a0d            22177 main/binary-amd64/Packages
+ be3515186b925fb3302edeaed7bcefe09b8bf39082506cfe98e6a9c374a6e9992c4fbb544ab01fcdf6ac572170d638d3b2570217456abb1769c6afb8938a711b             6635 main/binary-amd64/Packages.gz
+ 91dad523737688d33781a5177a43b6d3c689fc55edc4013e4a3f9f1d7b78f942605be2eefcf840f38485f2be9af42eed0995889f03bddef8f88259ca7af7e85f            20549 main/binary-arm64/Packages
+ dda75cc3ae25d382dbb5f1b65ae70899e24d3ecdea360f73b39e7d56939c5a85386e71a4bb1e9339c9baf5c7a702534830e60d63b38a936a793e4957db15e01b             6398 main/binary-arm64/Packages.gz
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-i386/Packages
+ 1b46b9b08d5b338be9d732a1724795b2eab63daffde377218727c90857b79fe6a47bceed495117fcde60f7339812ef75ef4c69f82dd79fb69b6cbf8006b521f2               20 main/binary-i386/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQ26xD2k++Yyd60weVX1wDmoF2PrwUCaxrRXwAKCRBX1wDmoF2P
+r1svAQDnV0Jj6sJdX4htAxHbQOwSIpKzZGGL+Z0WkB7iScRM6QEAphDkHyIR4x2u
+53t7YEyRXCPS7PFjyDHbi+E4UYryjQE=
+=q7Oj
+-----END PGP SIGNATURE-----

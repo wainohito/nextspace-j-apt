@@ -1,0 +1,288 @@
+Package: nextspace-j-core
+Architecture: i386
+Version: 20261207.0917+g72e1ccd1~deb12
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 52316
+Provides: nextspace-j-gnustep-base-1.31
+Depends: lib64gcc-s1, lib64stdc++6, libao4, libart-2.0-2, libavahi-client3, libavahi-common3, libavahi-compat-libdnssd1, libbsd0, libc6, libc6-amd64, libcairo2, libcups2, libcurl3-gnutls, libcurl4, libffi8, libfontconfig1, libfreetype6, libgif7, libgl1, libgmp10, libgnutls30, libicu-dev, libicu72, libjpeg62-turbo, libpng16-16, libsndfile1, libtiff6, libuuid1, libwebp7, libx11-6, libxcursor1, libxext6, libxfixes3, libxft2, libxml2, libxmu6, libxpm4, libxrandr2, libxrender1, libxslt1.1, libxt6, libzstd1, plymouth, plymouth-label, zlib1g, zsh
+Filename: pool/bookworm/main/n/nextspace-j-core/nextspace-j-core_20261207.0917+g72e1ccd1~deb12_i386.deb
+Size: 10723504
+MD5sum: 423c5db806e618950e2be241ceee1b1f
+SHA1: d21fe410957cf10bbd62043b2e5d784c19f853b5
+SHA256: 07bded03ed1d6fc6f94d9ac2e4437e67bdcac7c7e4245528d0db2eabf5b8f766
+SHA512: b9ce2a445373836a4508ebef6f078b02a66d7986c5c2a1987d880c605d6c374c627d631a6813edd25ec61912989555253db37d775daff1aa67f52101f84ea4ad
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J core libraries
+ GNUstep libraries (libs-base, libs-gui with the Japanese localization 
+ and inline input, libs-back), libobjc2, libdispatch, CoreFoundation, 
+ libwraster and gnustep-make for NEXTSPACE-J, a Japanese fork of the 
+ NEXTSPACE desktop.
+
+Package: nextspace-j-core
+Architecture: i386
+Version: 20261210.1452+ge4f6b0ca~deb12
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 54332
+Provides: nextspace-j-gnustep-base-1.31
+Depends: lib64gcc-s1, lib64stdc++6, libao4, libart-2.0-2, libavahi-client3, libavahi-common3, libavahi-compat-libdnssd1, libbsd0, libc6, libc6-amd64, libcairo2, libcups2, libcurl3-gnutls, libcurl4, libffi8, libfontconfig1, libfreetype6, libgif7, libgl1, libgmp10, libgnutls30, libicu-dev, libicu72, libjpeg62-turbo, libpng16-16, libsndfile1, libtiff6, libuuid1, libwebp7, libx11-6, libxcursor1, libxext6, libxfixes3, libxft2, libxml2, libxmu6, libxpm4, libxrandr2, libxrender1, libxslt1.1, libxt6, libzstd1, plymouth, plymouth-label, zlib1g, zsh
+Filename: pool/bookworm/main/n/nextspace-j-core/nextspace-j-core_20261210.1452+ge4f6b0ca~deb12_i386.deb
+Size: 11424232
+MD5sum: dd43219019cc850da4f68d93648da106
+SHA1: 253c1b99007f9e990aff9ce8ed2d15a4cc460f8e
+SHA256: b256e7fd4305f2cb7ac480a13d46270da959c41f364df0257a2e313ef57492b7
+SHA512: 7dec35aec158b3f2b0cbb9819543001381abbef0626b0d8366ac34341919c7d0191f7cb467ec7c2cab85eb792b6291642a0f4f1dde3dac86f4cc921506d46047
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J core libraries
+ GNUstep libraries (libs-base, libs-gui with the Japanese localization 
+ and inline input, libs-back), libobjc2, libdispatch, CoreFoundation, 
+ libwraster and gnustep-make for NEXTSPACE-J, a Japanese fork of the 
+ NEXTSPACE desktop.
+
+Package: nextspace-j-desktop
+Architecture: i386
+Version: 20261207.0917+g72e1ccd1~deb12
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 4
+Depends: nextspace-j (= 20261207.0917+g72e1ccd1~deb12), nextspace-j-ja (= 20261207.0917+g72e1ccd1~deb12), nextspace-j-extra (= 20261207.0917+g72e1ccd1~deb12), nextspace-j-dockapps (= 20261207.0917+g72e1ccd1~deb12), firefox-esr, chromium, whitegate
+Filename: pool/bookworm/main/n/nextspace-j-desktop/nextspace-j-desktop_20261207.0917+g72e1ccd1~deb12_i386.deb
+Size: 920
+MD5sum: a83933013b13b2d8bf0c72684f5a961d
+SHA1: e6505458451c15ba7c3a529fa36b50ce7fc96701
+SHA256: 8a23a3c45959417d6955060264ae2c5845001ebef4c6d82dbd91bd7ac32b8f0a
+SHA512: 91c8d213aaf771c411cbe2340e55e2ac17fcf2ad0031964e30f1d87a0cdf92d64135adb5e4a7ebf9e46f3112e7cd58c1fa6858aa868501f3734c5b777d367c83
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J desktop (all packages)
+ Installs the whole NEXTSPACE-J desktop: NEXTSPACE with Japanese 
+ localization and input, extra applications, dockapps, Firefox and 
+ Chromium, the WhiteGate personal firewall.
+
+Package: nextspace-j-desktop
+Architecture: i386
+Version: 20261210.1452+ge4f6b0ca~deb12
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 4
+Depends: nextspace-j (= 20261210.1452+ge4f6b0ca~deb12), nextspace-j-ja (= 20261210.1452+ge4f6b0ca~deb12), nextspace-j-extra (= 20261210.1452+ge4f6b0ca~deb12), nextspace-j-dockapps (= 20261210.1452+ge4f6b0ca~deb12), firefox-esr, chromium, whitegate
+Filename: pool/bookworm/main/n/nextspace-j-desktop/nextspace-j-desktop_20261210.1452+ge4f6b0ca~deb12_i386.deb
+Size: 924
+MD5sum: c580ac7a579d115f655d0e5487f34cef
+SHA1: 35cf78e2d6ccaa7c54f9dff49440066d64ded98a
+SHA256: 19dd6edb16c312334c8f9deb382569b0147f721fe184bc02538d1b24b9c07ca4
+SHA512: ad3fc5e5eea4f530fcd66eca99ac70891059381ee2f0e718506de8ae69f4621d397b2435f77983550e4658f1bf95201c1c88bd7090296b22465f23bba8485f7f
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J desktop (all packages)
+ Installs the whole NEXTSPACE-J desktop: NEXTSPACE with Japanese 
+ localization and input, extra applications, dockapps, Firefox and 
+ Chromium, the WhiteGate personal firewall.
+
+Package: nextspace-j-dockapps
+Architecture: i386
+Version: 20261207.0917+g72e1ccd1~deb12
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 1284
+Depends: nextspace-j (= 20261207.0917+g72e1ccd1~deb12), asmon, bubblefishymon, libasound2, libc6-amd64, libdockapp3, libx11-6, libxext6, libxpm4, wmbattery, wmbubble, wmbutton, wmcalc, wmcalclock, wmcliphist, wmclock, wmclockmon, wmcore, wmcpuload, wmcube, wmdiskmon, wmfsm, wmget, wmgtemp, wmifinfo, wmifs, wmitime, wmix, wmmemload, wmmisc, wmmon, wmmoonclock, wmnd, wmpinboard, wmpuzzle, wmressel, wmshutdown, wmstickynotes, wmsun, wmsysmon, wmtemp, wmtime, wmtop, wmusic, wmwave, wmwork, wmxres
+Filename: pool/bookworm/main/n/nextspace-j-dockapps/nextspace-j-dockapps_20261207.0917+g72e1ccd1~deb12_i386.deb
+Size: 134384
+MD5sum: c16eb8618e37d7e91205fa86f8081a2f
+SHA1: b4fad273f54a99aac941da8bbfe026a4668368f0
+SHA256: 893e4e2cb5281c12d4a887e0c8c158a43a1f8d83a0d18e7023fd730e902205a6
+SHA512: a984e8d612512b46f9ae438483c311e02e6bb505a188dc8479e5552e825e09889ee757d3808d93b7276da5dd6f7269779fdae70318547043a14d405dc1aefa2b
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J dockapps
+ Window Maker dockapps as /Applications/Dockapps/*.app for the NEXTSPACE 
+ Dock.
+
+Package: nextspace-j-dockapps
+Architecture: i386
+Version: 20261210.1452+ge4f6b0ca~deb12
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 1332
+Depends: nextspace-j (= 20261210.1452+ge4f6b0ca~deb12), asmon, bubblefishymon, libasound2, libc6-amd64, libdockapp3, libx11-6, libxext6, libxfixes3, libxmu6, libxpm4, wmbattery, wmbubble, wmbutton, wmcalc, wmcalclock, wmcliphist, wmclock, wmclockmon, wmcore, wmcpuload, wmcube, wmdiskmon, wmfsm, wmget, wmgtemp, wmifinfo, wmifs, wmitime, wmix, wmmemload, wmmisc, wmmon, wmmoonclock, wmnd, wmpinboard, wmpuzzle, wmressel, wmshutdown, wmstickynotes, wmsun, wmsysmon, wmtemp, wmtime, wmtop, wmusic, wmwave, wmwork, wmxres
+Filename: pool/bookworm/main/n/nextspace-j-dockapps/nextspace-j-dockapps_20261210.1452+ge4f6b0ca~deb12_i386.deb
+Size: 146112
+MD5sum: 62bc9c80f28d3be3b1d63180a2842f6f
+SHA1: 60a87d3a0fd6a00ecb173a0e050083e0b85cc9c7
+SHA256: 299cbcda2acda3a5b221b5d9907c7e92652cf2d4f86b3c0f7e60f7d79dada449
+SHA512: 9924f15437da22caccb5d0e0f6aec73ed4322cd8ffe233a7e694b98bf145d0920c2e1a920bd61223e0bcded199a29e9d19cfb0da4ef3d515995a45b4bcfb18ea
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J dockapps
+ Window Maker dockapps as /Applications/Dockapps/*.app for the NEXTSPACE 
+ Dock.
+
+Package: nextspace-j-extra
+Architecture: i386
+Version: 20261207.0917+g72e1ccd1~deb12
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 22760
+Depends: nextspace-j (= 20261207.0917+g72e1ccd1~deb12), avahi-utils, chromium, ffmpeg, firefox-esr, freerdp2-x11, lib64gcc-s1, lib64stdc++6, libc6-amd64, libfreetype6, libglib2.0-0, libsdl2-2.0-0, libvncclient1, libx11-6, poppler-utils, python3, rclone, recollcmd, sane-utils, scrot, slop, unrtf, vlc-bin, vlc-plugin-base, vlc-plugin-video-output, xdotool
+Filename: pool/bookworm/main/n/nextspace-j-extra/nextspace-j-extra_20261207.0917+g72e1ccd1~deb12_i386.deb
+Size: 5252752
+MD5sum: e84316fad7968ceeba9fd878c10c470b
+SHA1: 956e249eb63c92235eba9de6a5dd328104cc272e
+SHA256: 327a060f67355ef1cbbd4f99878caa2c47357cc5eb8e4718e3a637d92e3e68a2
+SHA512: 5c31719d8bd8e4d78d97d6e9542c880c8e9d3a5b0ff8846a47c3b0b24cbbfcfe442101cc0952d11889cb276b3d11efbf4e36eadeeec8a93190c18bb762bdb8a3
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J extra applications
+ Applications ported from GNUstep Desktop (gs-desktop) with Japanese 
+ localization, WebBrowser, and the Firefox.app and Chromium.app wrappers.
+
+Package: nextspace-j-extra
+Architecture: i386
+Version: 20261210.1452+ge4f6b0ca~deb12
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 23896
+Depends: nextspace-j (= 20261210.1452+ge4f6b0ca~deb12), avahi-utils, chromium, ffmpeg, firefox-esr, freerdp2-x11, lib64gcc-s1, lib64stdc++6, libc6-amd64, libfreetype6, libglib2.0-0, libsdl2-2.0-0, libvncclient1, libx11-6, poppler-utils, python3, rclone, recollcmd, sane-utils, scrot, slop, unrtf, vlc-bin, vlc-plugin-base, vlc-plugin-video-output, xdotool
+Filename: pool/bookworm/main/n/nextspace-j-extra/nextspace-j-extra_20261210.1452+ge4f6b0ca~deb12_i386.deb
+Size: 7065996
+MD5sum: f56cdfb9faff989718c7380c19c3e61f
+SHA1: d06bc6f69eb42585aac4321510acfb65120fb617
+SHA256: 9584f57fce26a5e6fbad84c9c4e03c85732527de09ffeba8aad61fcf33b3643c
+SHA512: 27a881f7a8054ff7c370a296a5eb62e070b92078abac39d0415961783383fb3fd4e6782c13da0c0825a38bc0862dc8db4c4af1c334c1b3e4582ecc4a045f2d22
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J extra applications
+ Applications ported from GNUstep Desktop (gs-desktop) with Japanese 
+ localization, WebBrowser, and the Firefox.app and Chromium.app wrappers.
+
+Package: nextspace-j-ja
+Architecture: i386
+Version: 20261207.0917+g72e1ccd1~deb12
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 256
+Depends: nextspace-j-core (= 20261207.0917+g72e1ccd1~deb12), python3, unattended-upgrades, fcitx5, fcitx5-config-qt, fcitx5-frontend-gtk2, fcitx5-frontend-gtk3, fcitx5-frontend-gtk4, fcitx5-frontend-qt5, fcitx5-frontend-qt6, fcitx5-mozc, fontconfig, fonts-noto-cjk, fonts-noto-cjk-extra, fonts-vlgothic, im-config, lib64gcc-s1, lib64stdc++6, libc6-amd64, libqt6core6, libqt6gui6, libqt6widgets6, pasystray, pulseaudio-utils, task-japanese, wmsystemtray
+Filename: pool/bookworm/main/n/nextspace-j-ja/nextspace-j-ja_20261207.0917+g72e1ccd1~deb12_i386.deb
+Size: 34616
+MD5sum: 1fd9dd94d249c944c71865e80a9677f7
+SHA1: 4e380bb2cd2e61ea5151f2ebbff9dc97a7340ffc
+SHA256: 1e34c14cdc0064326155489e6c556e9fb00024684b712bac3dbdb319d092f55d
+SHA512: c6640274607a78f7cf27710d6610c607284a1b502d57c6e3be8ad0ede3db207859209115955672cf9190399ff04352cf100040560621adaa0b1936d8cb02917d
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J Japanese environment
+ Session scripts and the first login settings of NEXTSPACE-J: Japanese 
+ UI and fonts, fcitx5 + Mozc inline input, a Qt style in NEXTSPACE's 
+ look, input mode and volume in the Dock, fontconfig fonts for 
+ NEXTSPACE, time zone changes from Preferences, automatic security 
+ updates.
+
+Package: nextspace-j-ja
+Architecture: i386
+Version: 20261210.1452+ge4f6b0ca~deb12
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 280
+Depends: nextspace-j-core (= 20261210.1452+ge4f6b0ca~deb12), python3, unattended-upgrades, fcitx5, fcitx5-config-qt, fcitx5-frontend-gtk2, fcitx5-frontend-gtk3, fcitx5-frontend-gtk4, fcitx5-frontend-qt5, fcitx5-frontend-qt6, fcitx5-mozc, fontconfig, fonts-noto-cjk, fonts-noto-cjk-extra, fonts-vlgothic, gir1.2-gtk-3.0, gir1.2-nm-1.0, im-config, lib64gcc-s1, lib64stdc++6, libc6-amd64, libqt6core6, libqt6gui6, libqt6widgets6, network-manager, pasystray, polkitd, pulseaudio-utils, python3-cairo, python3-gi, python3-gi-cairo, task-japanese, wireless-regdb, wmsystemtray, wpasupplicant
+Filename: pool/bookworm/main/n/nextspace-j-ja/nextspace-j-ja_20261210.1452+ge4f6b0ca~deb12_i386.deb
+Size: 41124
+MD5sum: 0e948f39adc6bd6eca56f9502afdd444
+SHA1: c3b0a64b86a7e6937fc493004d5eb516706ce192
+SHA256: 887a98f96bb62a8954049e10516e6a6ceffe6732ae64727e9fa4bc0b9ec53c84
+SHA512: deeefcfe74f01e5b23a6e2b9324240ebad9926000f6d0feceb3a5669ae45128ad3f98be65a1f1e8a393de4426f2b844b8b03e2e1b37a6e1869397a1db5f3df2d
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J Japanese environment
+ Session scripts and the first login settings of NEXTSPACE-J: Japanese 
+ UI and fonts, fcitx5 + Mozc inline input, a Qt style in NEXTSPACE's 
+ look, input mode, volume and network in the Dock, NetworkManager for 
+ the network, fontconfig fonts for NEXTSPACE, time zone changes from 
+ Preferences, automatic security updates.
+
+Package: nextspace-j
+Architecture: i386
+Version: 20261207.0917+g72e1ccd1~deb12
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 59620
+Depends: nextspace-j-core (= 20261207.0917+g72e1ccd1~deb12), nextspace-j-ja (= 20261207.0917+g72e1ccd1~deb12), dbus, fontconfig, lib64gcc-s1, libbsd0, libc6-amd64, libdbus-1-3, libexif12, libfontconfig1, libglib2.0-0, libmagic1, libpam0g, libpulse0, libudisks2-0, libupower-glib3, libx11-6, libxcomposite1, libxcursor1, libxdamage1, libxext6, libxfixes3, libxft2, libxinerama1, libxkbfile1, libxrandr2, libxrender1, pulseaudio, udisks2, upower, x11-xkb-utils, x11-xserver-utils, xfonts-100dpi, xfonts-base, xserver-xorg-core, xserver-xorg-input-evdev, xserver-xorg-input-synaptics, xserver-xorg-video-intel, xserver-xorg-video-vmware
+Filename: pool/bookworm/main/n/nextspace-j/nextspace-j_20261207.0917+g72e1ccd1~deb12_i386.deb
+Size: 11138188
+MD5sum: d0cbaaeb6a8160eb0debfdfccc29ac5e
+SHA1: 7273cdbac94240ef78b1af08dc72760159cd0cb2
+SHA256: c8bd486c1196f29a3e9ba4c1dcb057f2931350e584421b20dbb0ea30a8199421
+SHA512: cedff1af65594404dd342b80715bcdcf5c0ceb101a9bc2bda926cccad330c50777fb19354721500a16e1573c2b4f032ace02103075a481d42c7b601852e94a77
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J desktop: frameworks and applications
+ Login window, Workspace (file viewer, Dock and window manager), 
+ Preferences, Terminal, TextEdit and the other NEXTSPACE applications, 
+ with Japanese localization.
+
+Package: nextspace-j
+Architecture: i386
+Version: 20261210.1452+ge4f6b0ca~deb12
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 65700
+Depends: nextspace-j-core (= 20261210.1452+ge4f6b0ca~deb12), nextspace-j-ja (= 20261210.1452+ge4f6b0ca~deb12), dbus, fontconfig, lib64gcc-s1, libbsd0, libc6-amd64, libdbus-1-3, libexif12, libfontconfig1, libglib2.0-0, libmagic1, libpam0g, libpulse0, libudisks2-0, libupower-glib3, libx11-6, libxcomposite1, libxcursor1, libxdamage1, libxext6, libxfixes3, libxft2, libxinerama1, libxkbfile1, libxrandr2, libxrender1, libxss1, pulseaudio, udisks2, upower, x11-xkb-utils, x11-xserver-utils, xfonts-100dpi, xfonts-base, xserver-xorg-core, xserver-xorg-input-evdev, xserver-xorg-input-synaptics, xserver-xorg-video-intel, xserver-xorg-video-vmware
+Filename: pool/bookworm/main/n/nextspace-j/nextspace-j_20261210.1452+ge4f6b0ca~deb12_i386.deb
+Size: 17226672
+MD5sum: a548a64531e540d6cae4fd4ecca16005
+SHA1: 466a2d73f1def7f75fbfbfbc581abac3532434e1
+SHA256: b2a46dcaaa8597d3d99d8a0266bcfad5ff19f85af64d32d55faec09f85c4753d
+SHA512: 1694b3a45327146ac09008936a8dba62226d79a85f4c28b94fe7ba2968a283ff42e80a469515954160c929a13c4d507eeefa63727d7989b251f2976a36d8460c
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J desktop: frameworks and applications
+ Login window, Workspace (file viewer, Dock and window manager), 
+ Preferences, Terminal, TextEdit and the other NEXTSPACE applications, 
+ with Japanese localization.
+
+Package: whitegate
+Architecture: i386
+Version: 0.1.3~deb12
+Priority: optional
+Section: net
+Maintainer: wainohito <340108597+wainohito@users.noreply.github.com>
+Installed-Size: 652
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.65.1), libjson-glib-1.0-0 (>= 1.5.2), libmnl0 (>= 1.0.3-4~), libnetfilter-log1 (>= 0.0.13), libnetfilter-queue1 (>= 1.0.2), libpsl5 (>= 0.16.0), libqt6core6 (>= 6.4.0), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6widgets6 (>= 6.3.0), libsoup-3.0-0 (>= 3.0.3), libstdc++6 (>= 5), nftables, dbus, glib-networking, ca-certificates
+Filename: pool/bookworm/main/n/whitegate/whitegate_0.1.3~deb12_i386.deb
+Size: 222120
+MD5sum: 166697cb504968c452718eac41b9cdb6
+SHA1: 8e5287f7194646f0b495e9c891424e35698be27a
+SHA256: fc7ea0ec10756e212b2e3b5d799afc20c5bf7fd2a3603d24adb30725a07438cc
+SHA512: 6903769cf1d561e4bb5d58b02378779eb193f59c0178d434ef07c406a86c92c09054f62aede182d7efdd875b35fd7a5d4be909d8682ea5b20c860b7f234d62df
+Description: personal firewall that allows only what you choose
+ WhiteGate shows which programs talk to the Internet, the local network or
+ nobody, and which services wait for connections from other computers, in
+ plain words. In log mode (the first run) it only records connections, so
+ the apps and the system's updates can be tried first and allowed later.
+ .
+ This version records only (log mode); blocking comes later.
+
+Package: whitegate
+Architecture: i386
+Version: 0.2.1~deb12
+Priority: optional
+Section: net
+Maintainer: wainohito <340108597+wainohito@users.noreply.github.com>
+Installed-Size: 871
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.65.1), libjson-glib-1.0-0 (>= 1.5.2), libmnl0 (>= 1.0.3-4~), libnetfilter-log1 (>= 0.0.13), libnetfilter-queue1 (>= 1.0.3), libpsl5 (>= 0.16.0), libqt6core6 (>= 6.4.0), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6widgets6 (>= 6.3.0), libsoup-3.0-0 (>= 3.0.3), libstdc++6 (>= 5), nftables, dbus, glib-networking, ca-certificates
+Filename: pool/bookworm/main/n/whitegate/whitegate_0.2.1~deb12_i386.deb
+Size: 405216
+MD5sum: 5d9bdd1547baa7b81d0bad21c6696a56
+SHA1: b708cbce90f5dcde6c653f5f9f168efd50895ab4
+SHA256: cf2ee8280e66f07327a5e06fffb641ff76318b17c168834b744b23b4d9c16072
+SHA512: 871226235c51206bce9844953df26866c1573cf2fdd9a12394d0631906b2d4d4d183ee614ba718ee2bcfb999bc60e3d5501f467561a6e518504f469c77d004b8
+Description: personal firewall that allows only what you choose
+ WhiteGate shows which programs talk to the Internet, the local network or
+ nobody, and which services wait for connections from other computers, in
+ plain words. A program reaches the network only once it is allowed: a
+ new one is asked about first, in a dialog that says which app wants to
+ reach where. Log mode only records connections, so the rules can be made
+ from what the computer actually does.
+
