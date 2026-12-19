@@ -1,0 +1,50 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64 i386
+Codename: bookworm
+Components: main
+Date: Sat, 19 Dec 2026 20:27:54 +0000
+Description: NEXTSPACE-J (Japanese NEXTSPACE desktop) for Debian bookworm
+Label: NEXTSPACE-J
+Origin: NEXTSPACE-J
+Suite: bookworm
+MD5Sum:
+ 0ae27e04791479ed7c5ed094a69837f9              235 Release
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-amd64/Packages
+ 4a4dd3598707603b3f76a2378a4504aa               20 main/binary-amd64/Packages.gz
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-arm64/Packages
+ 4a4dd3598707603b3f76a2378a4504aa               20 main/binary-arm64/Packages.gz
+ e57010ddada37dc8a388a396f56da9ca            23008 main/binary-i386/Packages
+ 020b18f2385e78a729a8507fcad99405             6244 main/binary-i386/Packages.gz
+SHA1:
+ d8c113b0b60a8383513cc67d7a2ecf340609592b              235 Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-amd64/Packages
+ a0fddd5458378c1bf3c10dd2f5c060d1347741ed               20 main/binary-amd64/Packages.gz
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-arm64/Packages
+ a0fddd5458378c1bf3c10dd2f5c060d1347741ed               20 main/binary-arm64/Packages.gz
+ 3f6f1e02059a5b9ce487a26636fef54318f1e675            23008 main/binary-i386/Packages
+ 1b1b7377f0282ab9f415fdad451c701eb513e8af             6244 main/binary-i386/Packages.gz
+SHA256:
+ 3b1f75ba9bc56822783438f220f84eaef97ffbe463c33349c58d6c09deeaa362              235 Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-amd64/Packages
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec               20 main/binary-amd64/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-arm64/Packages
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec               20 main/binary-arm64/Packages.gz
+ c454674f348d6bf3484fc6d0d2aac4572e86026a78d82f90db970ac4051bd3cc            23008 main/binary-i386/Packages
+ 107c03c1e5c184fc358de29920b61e3b45c803babc36e4530a40ca56bfa78d2a             6244 main/binary-i386/Packages.gz
+SHA512:
+ b827a28cbc22a0eff8021339ab655c61388f2b77266fc7db072196551f61c28a443d695ab821593c08cf55b3b2791a89dbc831ed1ee2b2b4ec39381f66a5e72a              235 Release
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-amd64/Packages
+ 1b46b9b08d5b338be9d732a1724795b2eab63daffde377218727c90857b79fe6a47bceed495117fcde60f7339812ef75ef4c69f82dd79fb69b6cbf8006b521f2               20 main/binary-amd64/Packages.gz
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-arm64/Packages
+ 1b46b9b08d5b338be9d732a1724795b2eab63daffde377218727c90857b79fe6a47bceed495117fcde60f7339812ef75ef4c69f82dd79fb69b6cbf8006b521f2               20 main/binary-arm64/Packages.gz
+ 126edc716ff10154e3d78220f426aed972106df36022fade71993f65a38c2673c86ee5428c048d5e7eaee842169eeea25b9535304796fca2dc5c89ac7e0b7a2f            23008 main/binary-i386/Packages
+ b96b235ecaeb1ae79dcf7898200a8443e3bd31a438d54542b4c78c737de2a8b7d8b226af9206924984ec133aa234d6ce5bdd4d773bddd8c1f3fbcf428e0a7a7a             6244 main/binary-i386/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQ26xD2k++Yyd60weVX1wDmoF2PrwUCayboygAKCRBX1wDmoF2P
+rxitAQDgVubkhet5q+2QC/WURu9V654snqYIsgXhavEz16xoCwD/fj592pBYGXsP
+QE0FR0W2RJV9NytYH4WDaHgeA9j8oQM=
+=XU9R
+-----END PGP SIGNATURE-----
