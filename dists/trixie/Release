@@ -1,0 +1,40 @@
+Architectures: amd64 arm64 i386
+Codename: trixie
+Components: main
+Date: Fri, 25 Dec 2026 17:59:44 +0000
+Description: NEXTSPACE-J (Japanese NEXTSPACE desktop) for Debian trixie
+Label: NEXTSPACE-J
+Origin: NEXTSPACE-J
+Suite: trixie
+MD5Sum:
+ 6cfb7ba901c39f7b46792872c35d3a6f              229 Release
+ 6fc3a005fa3acf5a3d992c10e8a0314a            36799 main/binary-amd64/Packages
+ 5354d0f9db48cfc596c8f5e81bcbe792             9893 main/binary-amd64/Packages.gz
+ c77ce1c1e7526e243331e95ead6d6092            31481 main/binary-arm64/Packages
+ db1d112958d46fbba8984fd593bc160a             8532 main/binary-arm64/Packages.gz
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-i386/Packages
+ 4a4dd3598707603b3f76a2378a4504aa               20 main/binary-i386/Packages.gz
+SHA1:
+ 6b40e0f0764f66c68d0570d798f4a17d389772c2              229 Release
+ ddf1c17836d16a8fe53e7b9b92d57c901d1b65a1            36799 main/binary-amd64/Packages
+ dd87c3b0514f2448b05e92f1a8bcccb9061922b6             9893 main/binary-amd64/Packages.gz
+ eb379afcbcbf47ad78ddcd2cbcd00bf354c34329            31481 main/binary-arm64/Packages
+ 0499760b92db603dc037d7d09b0c6c07cd73826d             8532 main/binary-arm64/Packages.gz
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-i386/Packages
+ a0fddd5458378c1bf3c10dd2f5c060d1347741ed               20 main/binary-i386/Packages.gz
+SHA256:
+ 2a84cc886730939adc779df6f04bf90e9b4e83d4342d44734141b7371ef7a5d7              229 Release
+ 182033bc5f7ebcfcd140b1d5a206b7d78fb6735f0ee2c1f052f0500e3241f07b            36799 main/binary-amd64/Packages
+ b1d3e74efc9fe361ad3a3b445b4903c960b940e142c3317aa178f2841312c426             9893 main/binary-amd64/Packages.gz
+ af75133d74f3d8e12f6a604c848ffa9e751e48ab6496256f6bfe4410d7f1ebb1            31481 main/binary-arm64/Packages
+ a2663ad8876d0326e3925e6e1af2f46e4d8abb59668f50258a61f16e88ebdcc5             8532 main/binary-arm64/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-i386/Packages
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec               20 main/binary-i386/Packages.gz
+SHA512:
+ 44ab7b6edf96b46b23f95a9c6f4fd460b8ae870bf26f30ecef362ce8af801229ca680b372d9262d78b594f875ee156d0039029078ee120237e67964f8378b56d              229 Release
+ 4d34d28402561b7cceaac206a740b5f17f5582dda2abb2bea3d912aff174d84cd658e15e9bae643534ba0857167ca626abdff3330b73e23c5324f0b2ce666589            36799 main/binary-amd64/Packages
+ 9e44b3a2ed9076a5718a62bc5199ae37b85223f65703052284b6a4c4858ee7b13faa9cf242ef5f3a57c5e5133e0b150c6df859832594652b3b2013ad8a10b006             9893 main/binary-amd64/Packages.gz
+ 3dde7ddeeecf0cb31ea223b2125bad5172108aaa9c0defc919442611a3f385bdc485b6418c4bf1833856e406d9a846375e29910e33942a2170b3b073d37281cb            31481 main/binary-arm64/Packages
+ 4b77c99c4399140fee2e9d457adbfda1bb39d057132e42ad8e34c7dd9b469bed5c9a5c37f96282ebfe1edecab37480ec521a48ca28cf1dcd33e5987849e26156             8532 main/binary-arm64/Packages.gz
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-i386/Packages
+ 1b46b9b08d5b338be9d732a1724795b2eab63daffde377218727c90857b79fe6a47bceed495117fcde60f7339812ef75ef4c69f82dd79fb69b6cbf8006b521f2               20 main/binary-i386/Packages.gz

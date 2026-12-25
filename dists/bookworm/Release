@@ -1,0 +1,40 @@
+Architectures: amd64 arm64 i386
+Codename: bookworm
+Components: main
+Date: Fri, 25 Dec 2026 17:59:42 +0000
+Description: NEXTSPACE-J (Japanese NEXTSPACE desktop) for Debian bookworm
+Label: NEXTSPACE-J
+Origin: NEXTSPACE-J
+Suite: bookworm
+MD5Sum:
+ c5950287e68e65b153f0ceb0d36b9baf              235 Release
+ 906dc9a6c41d51928e89092bb2f5ba0c             4092 main/binary-amd64/Packages
+ 26f8b3e149625201bd8fba0fee7dc2c4             1606 main/binary-amd64/Packages.gz
+ 906dc9a6c41d51928e89092bb2f5ba0c             4092 main/binary-arm64/Packages
+ 26f8b3e149625201bd8fba0fee7dc2c4             1606 main/binary-arm64/Packages.gz
+ 7d632ae4b70fd160cf33184f117c2162            37151 main/binary-i386/Packages
+ c323b206eb3602a8e5afa84fcc21e39f            10171 main/binary-i386/Packages.gz
+SHA1:
+ 302bb41a9161eeddade73ecb74137649ce596d1c              235 Release
+ eaf22fd667d269cdd6e9998909d07ee4fdbeead5             4092 main/binary-amd64/Packages
+ ecc56181db683466880d385bc533913cdaad4b45             1606 main/binary-amd64/Packages.gz
+ eaf22fd667d269cdd6e9998909d07ee4fdbeead5             4092 main/binary-arm64/Packages
+ ecc56181db683466880d385bc533913cdaad4b45             1606 main/binary-arm64/Packages.gz
+ a4f628c07516a4ed67892c32212eaffd31cb305b            37151 main/binary-i386/Packages
+ ee915e2d3bdf00e4bd7b7733d5f414b068472d9e            10171 main/binary-i386/Packages.gz
+SHA256:
+ 5610f2a7c3e62c0cbf1a447725bf3e7d412e885f02203b01e305fc4cca69ef9c              235 Release
+ 68ce13b7cbd24b193c50de493c028ee35c8060c2da0ab5233a2604f2be56eb10             4092 main/binary-amd64/Packages
+ 3bc6072fad78118941a8426324817f4a5f7d12667e76981ac10d681ab6864b67             1606 main/binary-amd64/Packages.gz
+ 68ce13b7cbd24b193c50de493c028ee35c8060c2da0ab5233a2604f2be56eb10             4092 main/binary-arm64/Packages
+ 3bc6072fad78118941a8426324817f4a5f7d12667e76981ac10d681ab6864b67             1606 main/binary-arm64/Packages.gz
+ 78819eda912503f87312307fc49382643b74b45beeb32bab82e4a7235f98a791            37151 main/binary-i386/Packages
+ fb59fa94388772893fbf556baf1cacdd16b121cf4eb911cfdb66e365a59a1450            10171 main/binary-i386/Packages.gz
+SHA512:
+ 2ba04c9974364f377053e4ef4ebc0383daf3e63423a2a0433a031350ef427294017d5e0d45d953689e50b47739690f59a47edade2c04c37d0f51a23e98d9bd08              235 Release
+ 2563cc8f7f06ac973333f5c073c2df5ce7ae9d1fca047f5dd6c489e15276f068ea07f5421f65dc9e61f0f10c160dc3098296513344c1c477550bff5abd0d737f             4092 main/binary-amd64/Packages
+ 0da86a959227b125e818a42951f208c5564fb766ab9cfde8f79bd92a651a9322549f7fb94ff163edc48719303813c77e6a2d7a47f5f348c635e4b151f0f8efe6             1606 main/binary-amd64/Packages.gz
+ 2563cc8f7f06ac973333f5c073c2df5ce7ae9d1fca047f5dd6c489e15276f068ea07f5421f65dc9e61f0f10c160dc3098296513344c1c477550bff5abd0d737f             4092 main/binary-arm64/Packages
+ 0da86a959227b125e818a42951f208c5564fb766ab9cfde8f79bd92a651a9322549f7fb94ff163edc48719303813c77e6a2d7a47f5f348c635e4b151f0f8efe6             1606 main/binary-arm64/Packages.gz
+ 6629b2f1c8b27fc040ee39fa3571f614a27349d5a8e254162e0c9d4228305330a732ab62b18b53825cb6b48ca822bc04ee757b289a75331c36a5b75d69a54862            37151 main/binary-i386/Packages
+ abce13a30f344304e9a05fac2fd6b81369466b1f7fc063c237a05a0c1a42148fc205524f2e96c76c286eff941f66b28653723f45ba398f0e0035e62b3dd0323c            10171 main/binary-i386/Packages.gz

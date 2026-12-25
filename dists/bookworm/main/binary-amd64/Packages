@@ -1,0 +1,79 @@
+Package: vaiop-poulsback
+Architecture: all
+Version: 0.1~deb12
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Depends: linux-image-vaiop (>= 6.1.195-5~deb12), poulsback-mesa, poulsback-vaapi, xserver-xorg-video-poulsback, mpv
+Filename: pool/bookworm/main/n/vaiop-poulsback/vaiop-poulsback_0.1~deb12_all.deb
+Size: 2404
+MD5sum: 1e5469cac82520e4312fa57a33a3f2e6
+SHA1: 973a09175af1430404c2415ea0a6a216daa86035
+SHA256: cfc015f19c8f5053458bede9dc8755810335cf8f5b476e3c55c7e220d7d3a29c
+SHA512: 1c2f84088e61ff0b741911b345239e458ef7aa6e091afa5096b178a5255849edf9726ba5d8ddf30ea124bcaffefa515a8407bad6e61f2f8895cdadb0afe758e6
+Homepage: https://github.com/wainohito/nextspace-j
+Description: GPU drawing and video decoding for the Sony VAIO type P
+ Poulsback (https://poulsback.in) on the VAIO kernel (linux-image-vaiop,
+ whose GMA500 driver is Poulsback's poulsback.ko): OpenGL 2.1 / OpenGL ES
+ 2.0 (poulsback-mesa), H.264, MPEG-2, MPEG-4 and VC-1 decoding on the GPU
+ with VA-API (poulsback-vaapi, mpv --hwdec=vaapi) and its X driver.  Also
+ Poulsback's apt repository and signing key, without its own kernel.
+
+Package: vaiop-tuning
+Architecture: all
+Version: 0.5~deb12
+Priority: optional
+Section: admin
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Depends: hdparm, systemd
+Filename: pool/bookworm/main/n/vaiop-tuning/vaiop-tuning_0.5~deb12_all.deb
+Size: 6176
+MD5sum: 922d15ea87cebdbc23b8b2957034386f
+SHA1: aba7ebcba6c73e9e74e74011bec75abeb85f2d9f
+SHA256: 565db94187ea22d69594326d6a356039d4ab362d596204b365d7b06e807a6c68
+SHA512: 4324f10a6f3f42d5235f49419872b1ac14958ab16bd86b2f02def8c0c406d9eada31cc2c071acf3523227295b85e07c574dc245f5aec907cc54c6beabdae6e46
+Homepage: https://github.com/wainohito/nextspace-j
+Description: settings for the Sony VAIO type P and other GMA500 computers
+ On a computer with the Intel GMA500 (Poulsbo) display adapter (VAIO type P:
+ VGN-P and VPCP11): with the stock display driver, the X server with the
+ modesetting driver without acceleration; without Poulsback's OpenGL
+ (poulsback-mesa), no GLX (OpenGL programs do not run); the display driver
+ loaded early so the login window comes sooner; and GRUB's first
+ entry the VAIO kernel (linux-image-vaiop) without initramfs, which GRUB
+ leaves out after two starts that failed.  dictd and networking.service
+ (when ifupdown has only the loopback) are not started at boot.  Nothing is
+ changed on other computers.
+ .
+ The write cache of the SanDisk pSSD-P2 is turned off: with it on, the disk
+ loses runs of written data.
+
+Package: vaiop-tuning
+Architecture: all
+Version: 0.6~deb12
+Priority: optional
+Section: admin
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Depends: hdparm, systemd
+Filename: pool/bookworm/main/n/vaiop-tuning/vaiop-tuning_0.6~deb12_all.deb
+Size: 6440
+MD5sum: 46425b3564407c28c830598c605d7a4f
+SHA1: 8ddc2a1c81eb404de3f1c8ba1d529df2a7a0bc83
+SHA256: 69ad3729faa83356896b8d86f740495bd5d46154d5544c64a817527b1e9629d6
+SHA512: c4ec0f2e020b489bbc264e3af35588f194c9ea52b28075e58f474ca1d570a06ae13c5a88a7bdf466001a41d58be2924312db58b996804ee85f57b833417f30f1
+Homepage: https://github.com/wainohito/nextspace-j
+Description: settings for the Sony VAIO type P and other GMA500 computers
+ On a computer with the Intel GMA500 (Poulsbo) display adapter (VAIO type P:
+ VGN-P and VPCP11): with the stock display driver, the X server with the
+ modesetting driver without acceleration; without Poulsback's OpenGL
+ (poulsback-mesa), no GLX (OpenGL programs do not run); the display driver
+ loaded early so the login window comes sooner; and GRUB's first
+ entry the VAIO kernel (linux-image-vaiop) without initramfs, which GRUB
+ leaves out after two starts that failed.  dictd and networking.service
+ (when ifupdown has only the loopback) are not started at boot; dictd
+ is started for each connection where NEXTSPACE-J has its socket
+ (nextspace-j-dictd.socket), kept on revert.  Nothing is changed on
+ other computers.
+ .
+ The write cache of the SanDisk pSSD-P2 is turned off: with it on, the disk
+ loses runs of written data.
+

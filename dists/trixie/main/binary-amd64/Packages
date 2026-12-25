@@ -1,0 +1,584 @@
+Package: inspectan-gnustep
+Architecture: amd64
+Version: 0.2.0-1+gs1.31~deb13
+Priority: optional
+Section: admin
+Maintainer: wainohito <wainohito@gmail.com>
+Installed-Size: 171
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), nextspace-j-core (>= 20261207.0917+g72e1ccd1~deb13), nextspace-j-gnustep-base-1.31, inspectan (>= 0.2.0), sudo
+Filename: pool/trixie/main/n/inspectan-gnustep/inspectan-gnustep_0.2.0-1+gs1.31~deb13_amd64.deb
+Size: 44976
+MD5sum: ee89ec683359c7edc7004b7838fbb0d9
+SHA1: 08d59b4a00aa0925c2f6ac60f2202855178e5d10
+SHA256: 84a26d30ec9f92ce597dd09a33316a954f4f3745a689ecde86e074a0f2384c99
+SHA512: 87d7c34b58b54d0dd1ecba3ca47728f6867db610d572a7d5d5a9488beb477638d413ceeab030423d30ed7bd2fd3aee8933aa8ffe94ff9cd2a66ca86e7a9c0e09
+Description: tamper detection for Debian - GNUstep review and remediation app
+ Inspectan.app for NeXTSPACE / NextSpace-J and GNUstep desktops: review
+ findings, quarantine / delete / restore files, reinstall packages, approve
+ changes and configure scheduled scans. Privileged actions ask for the
+ user's password in a panel and run inspectan-helper through sudo.
+ .
+ inspectan-agent opens this app instead of the GTK one under WindowMaker or
+ when inspectan-gui is not installed.
+
+Package: inspectan-gnustep
+Architecture: amd64
+Version: 0.2.1-1+gs1.31~deb13
+Priority: optional
+Section: admin
+Maintainer: wainohito <wainohito@gmail.com>
+Installed-Size: 171
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), nextspace-j-core (>= 20261217.1950+gbba48c50~deb13), nextspace-j-gnustep-base-1.31, inspectan (>= 0.2.0), sudo
+Filename: pool/trixie/main/n/inspectan-gnustep/inspectan-gnustep_0.2.1-1+gs1.31~deb13_amd64.deb
+Size: 45220
+MD5sum: 686fed1a65228336a3db3d2a7b4bf136
+SHA1: ad5000049a45eaa60c3b0491e8f2b8f5733be4a7
+SHA256: 03d15ecdae0ce8afeb47336c026c873b7df5c1155eb520399da4097f6167e0e0
+SHA512: ef83a7da22dc086fd8f56610ff7fe3b9eee287780a30ff16259858e51707a04e33466e15870625d328e2b66918d6c5bc06f3463546228ab5dffa1b68c05d14ae
+Description: tamper detection for Debian - GNUstep review and remediation app
+ Inspectan.app for NeXTSPACE / NextSpace-J and GNUstep desktops: review
+ findings, quarantine / delete / restore files, reinstall packages, approve
+ changes and configure scheduled scans. Privileged actions ask for the
+ user's password in a panel and run inspectan-helper through sudo.
+ .
+ inspectan-agent opens this app instead of the GTK one under WindowMaker or
+ when inspectan-gui is not installed.
+
+Package: inspectan
+Architecture: amd64
+Version: 0.2.0-1~deb13
+Priority: optional
+Section: admin
+Maintainer: wainohito <wainohito@gmail.com>
+Installed-Size: 10375
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), debconf (>= 0.5) | debconf-2.0, systemd, pkexec | sudo
+Recommends: clamav, clamav-freshclam, inspectan-gnustep | inspectan-gui
+Suggests: clamav-daemon, gnome-shell-extension-appindicator
+Filename: pool/trixie/main/n/inspectan/inspectan_0.2.0-1~deb13_amd64.deb
+Size: 2218944
+MD5sum: 5496daf79a64246bc9769de946e9301d
+SHA1: a8a5c2d65d5dfd0cac8e31d20be2cbb99936a6ca
+SHA256: 9c57124988ff76e5783db06077d0a604c3f2201aa93f839071392ba26addf752
+SHA512: 7a544d2b0ebc9e771403e282d808a1b4b16ff7b77cbb2e1a46d15bceb2811438d3c9e715acf07d5ef777e388d3a6bcfd63906fc7ecec776ec5a94238d0c7164b
+Description: tamper detection for Debian (dpkg integrity + ClamAV)
+ Inspectan records executables, libraries and kernel modules together with
+ shell startup files, and on each run reports what changed outside of
+ package management: files whose content no longer matches dpkg's md5sums,
+ files not belonging to any package (checked with ClamAV), new setuid bits,
+ PATH / LD_PRELOAD additions and a disabled AppArmor / SELinux.
+ .
+ Scans run in a read-only systemd service (CAP_DAC_READ_SEARCH only), so
+ users can start them without sudo. Remediation (quarantine, delete,
+ reinstall, approve) goes through polkit (GTK GUI) or sudo (GNUstep app).
+ .
+ The session agent shows progress in the menu bar / tray
+ (StatusNotifierItem, XEmbed) or as a WindowMaker / NeXTSPACE dockapp.
+
+Package: inspectan
+Architecture: amd64
+Version: 0.2.1-1~deb13
+Priority: optional
+Section: admin
+Maintainer: wainohito <wainohito@gmail.com>
+Installed-Size: 10399
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), debconf (>= 0.5) | debconf-2.0, systemd, pkexec | sudo
+Recommends: clamav, clamav-freshclam, inspectan-gnustep | inspectan-gui
+Suggests: clamav-daemon, gnome-shell-extension-appindicator
+Filename: pool/trixie/main/n/inspectan/inspectan_0.2.1-1~deb13_amd64.deb
+Size: 2219876
+MD5sum: 36bc65bee670cf4e36c2be20e76125e7
+SHA1: 3976466746ed7acd30bcb830e3f7595bd14dddda
+SHA256: 823080508adf087788b5c765007b6c74b316d29d6b0aaf143deb27fd241f0ab0
+SHA512: 9f7580328cdcc931b1c08ba134bf25fda9fc60ebe6911fc1a95bb58ce6a45b75f8ddbfdc456d90deccdf32b05890de1313ed827ee1fb4e9f96d5e53a0a05eb9a
+Description: tamper detection for Debian (dpkg integrity + ClamAV)
+ Inspectan records executables, libraries and kernel modules together with
+ shell startup files, and on each run reports what changed outside of
+ package management: files whose content no longer matches dpkg's md5sums,
+ files not belonging to any package (checked with ClamAV), new setuid bits,
+ PATH / LD_PRELOAD additions and a disabled AppArmor / SELinux.
+ .
+ Scans run in a read-only systemd service (CAP_DAC_READ_SEARCH only), so
+ users can start them without sudo. Remediation (quarantine, delete,
+ reinstall, approve) goes through polkit (GTK GUI) or sudo (GNUstep app).
+ .
+ The session agent shows progress in the menu bar / tray
+ (StatusNotifierItem, XEmbed) or as a WindowMaker / NeXTSPACE dockapp.
+
+Package: nextspace-j-apple-bt-dkms
+Architecture: amd64
+Version: 20261221.2224+gb93e818a~deb13
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 52
+Depends: dkms, linux-headers-amd64
+Filename: pool/trixie/main/n/nextspace-j-apple-bt-dkms/nextspace-j-apple-bt-dkms_20261221.2224+gb93e818a~deb13_amd64.deb
+Size: 7004
+MD5sum: 07731b8e6cdba2eedd1aae316f4aa66d
+SHA1: c9c94e51889b151af72418768145ce43a2581c5d
+SHA256: 97b3b33e0a0e146ef7ad1bd80621f944ef7514287ef26648e9c818be4608652f
+SHA512: a9973fa68c0755eda682255deb66d2b314467cf122156a738661050a2c4c15d67cb7afcd3bb3bfe5b3fbbca1499be22a2a31e4f5047952cea9027bedcc7bf684
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J: Bluetooth of Intel Macs with a UART chip (DKMS)
+ apple-bt-serdev makes the Broadcom Bluetooth (ACPI BCM2E7C) of the 
+ MacBook8,1 and similar Intel Macs work: the kernel gives its UART to 
+ Apple's dummy SSDC device and powers the chip up with BT_WAKE low.  
+ Built with DKMS for every kernel; it does nothing on other machines.
+
+Package: nextspace-j-apple-bt-dkms
+Architecture: amd64
+Version: 20261226.0155+g3ce7bcc3~deb13
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 52
+Depends: dkms, linux-headers-amd64
+Filename: pool/trixie/main/n/nextspace-j-apple-bt-dkms/nextspace-j-apple-bt-dkms_20261226.0155+g3ce7bcc3~deb13_amd64.deb
+Size: 7004
+MD5sum: 93fda4069061a3ef6ad6312a0e6e9e22
+SHA1: eb12395dde820b115899265e6004d4576946c269
+SHA256: 1f341a88d57843975233a323c61254aab205c16302d556ca9d94308faab592ae
+SHA512: fd44b53ebbfd50f5a03fb992e090fea645173443e93177294f107787fb2358372778af850f186a12ff4be15240e0401f5e915c9cbf29eacc08d4d3ee3b943e26
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J: Bluetooth of Intel Macs with a UART chip (DKMS)
+ apple-bt-serdev makes the Broadcom Bluetooth (ACPI BCM2E7C) of the 
+ MacBook8,1 and similar Intel Macs work: the kernel gives its UART to 
+ Apple's dummy SSDC device and powers the chip up with BT_WAKE low.  
+ Built with DKMS for every kernel; it does nothing on other machines.
+
+Package: nextspace-j-bootsplash
+Architecture: amd64
+Version: 20261221.2224+gb93e818a~deb13
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 1016
+Depends: libc6, systemd
+Filename: pool/trixie/main/n/nextspace-j-bootsplash/nextspace-j-bootsplash_20261221.2224+gb93e818a~deb13_amd64.deb
+Size: 90396
+MD5sum: e1b897e17dbe97e743c2c21c2888ac78
+SHA1: 270fa2b3aaf9f74cb059c56efcb3a31670168555
+SHA256: e41d02ba2056c8c88cb41b38d0bc251c4ab2052bb5d5ea61f5a5e8221117f426
+SHA512: 99aa49e283b38efd7bef4af9a4e8b109b22b1871eaf64c8f7a73de00bb7852956c9423b0ae46229f50ac18fe1fbadb71a6d0c827b9bea590521c91c7840bba7d
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J boot screen
+ Boot screens in the manner of a NeXT computer's start: Testing 
+ system... from GRUB, Loading from disk... once the display driver is 
+ up, then the NEXTSPACE panel with a progress bar until the login 
+ window, drawn on the framebuffer by a small program (no plymouth). The 
+ bar fills in the time the last start took. Only with bootsplash on the 
+ kernel command line (not splash, which starts plymouth), which the 
+ package adds to the GRUB settings.
+
+Package: nextspace-j-bootsplash
+Architecture: amd64
+Version: 20261226.0155+g3ce7bcc3~deb13
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 1016
+Depends: libc6, systemd
+Filename: pool/trixie/main/n/nextspace-j-bootsplash/nextspace-j-bootsplash_20261226.0155+g3ce7bcc3~deb13_amd64.deb
+Size: 90456
+MD5sum: 58c3fe404c7d9749c4e43af7b9e07dbd
+SHA1: ea2ff1025626848dd351f28eacb13795f5b3ae03
+SHA256: 9837217e3e23a498ec2e4378bd54fab645fd1a4ea7358b2e517732fc16febb14
+SHA512: 52354d38da6a48a2d3abedb0dae4c5a217e0c3b8451d19a7f086e458a785508c2fe918b86abe148c0ca90f5eaeb298e5d9adbd664758c9bc7fa22c086b26f643
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J boot screen
+ Boot screens in the manner of a NeXT computer's start: Testing 
+ system... from GRUB, Loading from disk... once the display driver is 
+ up, then the NEXTSPACE panel with a progress bar until the login 
+ window, drawn on the framebuffer by a small program (no plymouth). The 
+ bar fills in the time the last start took. Only with bootsplash on the 
+ kernel command line (not splash, which starts plymouth), which the 
+ package adds to the GRUB settings.
+
+Package: nextspace-j-core
+Architecture: amd64
+Version: 20261221.2224+gb93e818a~deb13
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 56624
+Provides: nextspace-j-gnustep-base-1.31
+Depends: libao4, libart-2.0-2, libavahi-client3, libavahi-common3, libavahi-compat-libdnssd1, libbsd0, libc6, libcairo2, libcups2t64, libcurl3t64-gnutls, libcurl4t64, libffi8, libfontconfig1, libfreetype6, libgcc-s1, libgif7, libgl1, libgmp10, libgnutls30t64, libicu-dev, libicu76, libjpeg62-turbo, libpng16-16t64, libsndfile1, libstdc++6, libtiff6, libuuid1, libwebp7, libx11-6, libxcursor1, libxext6, libxfixes3, libxft2, libxml2, libxmu6, libxpm4, libxrandr2, libxrender1, libxslt1.1, libxt6t64, libzstd1, plymouth, plymouth-label, zlib1g, zsh
+Filename: pool/trixie/main/n/nextspace-j-core/nextspace-j-core_20261221.2224+gb93e818a~deb13_amd64.deb
+Size: 11547840
+MD5sum: e688bd18ca799bef43cc0936fda90a57
+SHA1: 4f8b3de30bcd7348ae175c1b99cf003ac4623b37
+SHA256: a31f6ee529cc3f6770928d65c73a8788ea1ab34256e6878bfb28d80cf9a0b303
+SHA512: 871a7ccc64fb19f20457afd3736c238572b481a020fa2077d45f41a61628510661eaf439f13a142976b27a4312276eeb2f1305cd652da13f8c28070615820f41
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J core libraries
+ GNUstep libraries (libs-base, libs-gui with the Japanese localization 
+ and inline input, libs-back), libobjc2, libdispatch, CoreFoundation, 
+ libwraster and gnustep-make for NEXTSPACE-J, a Japanese fork of the 
+ NEXTSPACE desktop.
+
+Package: nextspace-j-core
+Architecture: amd64
+Version: 20261226.0155+g3ce7bcc3~deb13
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 56632
+Provides: nextspace-j-gnustep-base-1.31
+Depends: libao4, libart-2.0-2, libavahi-client3, libavahi-common3, libavahi-compat-libdnssd1, libbsd0, libc6, libcairo2, libcups2t64, libcurl3t64-gnutls, libcurl4t64, libffi8, libfontconfig1, libfreetype6, libgcc-s1, libgif7, libgl1, libgmp10, libgnutls30t64, libicu-dev, libicu76, libjpeg62-turbo, libpng16-16t64, libsndfile1, libstdc++6, libtiff6, libuuid1, libwebp7, libx11-6, libxcursor1, libxext6, libxfixes3, libxft2, libxml2, libxmu6, libxpm4, libxrandr2, libxrender1, libxslt1.1, libxt6t64, libzstd1, plymouth, plymouth-label, zlib1g, zsh
+Filename: pool/trixie/main/n/nextspace-j-core/nextspace-j-core_20261226.0155+g3ce7bcc3~deb13_amd64.deb
+Size: 11542296
+MD5sum: 2b07d329fd47b8d39728b04d0e61d209
+SHA1: 4a8eba443fa98b1425280d91abc51e94f598227d
+SHA256: b7a45922579c75d68c5b01e0a84253aef17655c0867172f8b77df5f41e79d890
+SHA512: e08d543ef261d1e031f30a424ba6fd430d6383ac695cc596fa85007c99effd30d3f4276ed411796fdb0484fd3cae25468a480c91910a2e03783e5e152fe28fa2
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J core libraries
+ GNUstep libraries (libs-base, libs-gui with the Japanese localization 
+ and inline input, libs-back), libobjc2, libdispatch, CoreFoundation, 
+ libwraster and gnustep-make for NEXTSPACE-J, a Japanese fork of the 
+ NEXTSPACE desktop.
+
+Package: nextspace-j-desktop
+Architecture: amd64
+Version: 20261221.2224+gb93e818a~deb13
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 4
+Depends: nextspace-j (= 20261221.2224+gb93e818a~deb13), nextspace-j-ja (= 20261221.2224+gb93e818a~deb13), nextspace-j-extra (= 20261221.2224+gb93e818a~deb13), nextspace-j-dockapps (= 20261221.2224+gb93e818a~deb13), nextspace-j-bootsplash (= 20261221.2224+gb93e818a~deb13), firefox-esr, webext-ublock-origin-firefox, chromium, whitegate (>= 0.3.0~), olaireky-nextspace, inspectan, inspectan-gnustep
+Filename: pool/trixie/main/n/nextspace-j-desktop/nextspace-j-desktop_20261221.2224+gb93e818a~deb13_amd64.deb
+Size: 1036
+MD5sum: ae7707c6952a8ef6519d0b5153ee4215
+SHA1: 4e2f24cb1f3fd1917fb268ccbf6ca81b82bc39ad
+SHA256: 691155b264a83292e2777f9faec455b78605e70a44a5bfd811a4cdca95d2c8f9
+SHA512: 48686f22dc0e22f60ebd7f5fc21087f956f75b3b0116e01ff1f123f53eefe8a8634209f097003bc19eb0797208c3ea87d092e2ef654b693cd023d7f087c4abb8
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J desktop (all packages)
+ Installs the whole NEXTSPACE-J desktop: NEXTSPACE with Japanese 
+ localization and input, extra applications, dockapps, Firefox and 
+ Chromium, the WhiteGate personal firewall with Olaireky (which app sent 
+ and received how much) and the Inspectan tamper detection.
+
+Package: nextspace-j-desktop
+Architecture: amd64
+Version: 20261226.0155+g3ce7bcc3~deb13
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 4
+Depends: nextspace-j (= 20261226.0155+g3ce7bcc3~deb13), nextspace-j-ja (= 20261226.0155+g3ce7bcc3~deb13), nextspace-j-extra (= 20261226.0155+g3ce7bcc3~deb13), nextspace-j-dockapps (= 20261226.0155+g3ce7bcc3~deb13), nextspace-j-bootsplash (= 20261226.0155+g3ce7bcc3~deb13), firefox-esr, webext-ublock-origin-firefox, chromium, whitegate (>= 0.3.0~), olaireky-nextspace, inspectan, inspectan-gnustep
+Filename: pool/trixie/main/n/nextspace-j-desktop/nextspace-j-desktop_20261226.0155+g3ce7bcc3~deb13_amd64.deb
+Size: 1036
+MD5sum: edf025be1ce09898ea5d6d9034b02672
+SHA1: 2f17f6449e450a3d569f8332b30f5da9fb335a4a
+SHA256: 015711b5ccf007b2af2757448ba432fed6bba8f182deb7e530202f7afbc04089
+SHA512: a9f3891f94958b33aa17c979a351c3e3dea9f30076d2c07f00c61e35a225b24f43acf60ace48ecba1195fe96951c6c490f806d7c8b4089e54c7cb32fbc77ccaa
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J desktop (all packages)
+ Installs the whole NEXTSPACE-J desktop: NEXTSPACE with Japanese 
+ localization and input, extra applications, dockapps, Firefox and 
+ Chromium, the WhiteGate personal firewall with Olaireky (which app sent 
+ and received how much) and the Inspectan tamper detection.
+
+Package: nextspace-j-dockapps
+Architecture: amd64
+Version: 20261221.2224+gb93e818a~deb13
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 2020
+Depends: nextspace-j (= 20261221.2224+gb93e818a~deb13), asmon, libasound2t64, libc6, libcairo2, libcurl3t64-gnutls, libdockapp3, libglib2.0-0t64, libgtk-3-0t64, libgtk2.0-0t64, libplayerctl2, libsystemd0, libx11-6, libxext6, libxfixes3, libxft2, libxmu6, libxpm4, wmbattery, wmbubble, wmbutton, wmcalc, wmcalclock, wmclock, wmclockmon, wmcore, wmcpuload, wmcube, wmdiskmon, wmfsm, wmgtemp, wmifinfo, wmifs, wmitime, wmix, wmmemload, wmmon, wmmoonclock, wmnd, wmpuzzle, wmressel, wmshutdown, wmstickynotes, wmsun, wmsysmon, wmtemp, wmtime, wmtop, wmwave, wmwork, wmxres
+Filename: pool/trixie/main/n/nextspace-j-dockapps/nextspace-j-dockapps_20261221.2224+gb93e818a~deb13_amd64.deb
+Size: 315660
+MD5sum: de04ea3ffdf21a4be73bd5fbde44d752
+SHA1: dca9e0aec2e68626252f09e06b7c8dad26b9314c
+SHA256: ce01ec64b656bd38e3334b7830c0a3a2a5055d3775b49666756492c072ec40c3
+SHA512: d0ea4cdd9dc8944580f200406b36dfc7f25bc81cbb1cf6fd743989d211805fba73e8bf718c8880d5d62135d2a0f962134b749ba54adf20c82db3fe7daf9780f0
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J dockapps
+ Window Maker dockapps as /Applications/Dockapps/*.app for the NEXTSPACE 
+ Dock.
+
+Package: nextspace-j-dockapps
+Architecture: amd64
+Version: 20261226.0155+g3ce7bcc3~deb13
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 2020
+Depends: nextspace-j (= 20261226.0155+g3ce7bcc3~deb13), asmon, libasound2t64, libc6, libcairo2, libcurl3t64-gnutls, libdockapp3, libglib2.0-0t64, libgtk-3-0t64, libgtk2.0-0t64, libplayerctl2, libsystemd0, libx11-6, libxext6, libxfixes3, libxft2, libxmu6, libxpm4, wmbattery, wmbubble, wmbutton, wmcalc, wmcalclock, wmclock, wmclockmon, wmcore, wmcpuload, wmcube, wmdiskmon, wmfsm, wmgtemp, wmifinfo, wmifs, wmitime, wmix, wmmemload, wmmon, wmmoonclock, wmnd, wmpuzzle, wmressel, wmshutdown, wmstickynotes, wmsun, wmsysmon, wmtemp, wmtime, wmtop, wmwave, wmwork, wmxres
+Filename: pool/trixie/main/n/nextspace-j-dockapps/nextspace-j-dockapps_20261226.0155+g3ce7bcc3~deb13_amd64.deb
+Size: 315436
+MD5sum: 2d3a297b1198d62a8e21c8dd23001235
+SHA1: d43045d5d4500d8c166f5627d426ec00c80c57c7
+SHA256: 638ea86dced1f2c97cd89413370dbd573a4e0a3b5a9f523a69e8e1f5798c1143
+SHA512: 6e961150335b63134fbd14a9e7f9738a3424e56a8b95dc48db3af73d8d109f9d79d2c4281b96c9710a5cb4fb435f70ae1740bbcd8a4e585f2219ef51a69503e1
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J dockapps
+ Window Maker dockapps as /Applications/Dockapps/*.app for the NEXTSPACE 
+ Dock.
+
+Package: nextspace-j-extra
+Architecture: amd64
+Version: 20261221.2224+gb93e818a~deb13
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 33788
+Depends: nextspace-j (= 20261221.2224+gb93e818a~deb13), avahi-utils, chromium, dict-freedict-eng-jpn, dict-freedict-jpn-eng, dict-gcide, dict-wn, ffmpeg, firefox-esr, fontconfig, freerdp3-x11, libc6, libfontconfig1, libfreetype6, libgcc-s1, libglib2.0-0t64, libsdl2-2.0-0, libssl3t64, libstdc++6, libvncclient1, libx11-6, libxml2, libxrender1, libxss1, poppler-utils, python3, rclone, recollcmd, sane-utils, scrot, slop, unrtf, vlc-bin, vlc-plugin-base, vlc-plugin-video-output, xdotool, zlib1g
+Filename: pool/trixie/main/n/nextspace-j-extra/nextspace-j-extra_20261221.2224+gb93e818a~deb13_amd64.deb
+Size: 9112016
+MD5sum: 825184407aaa57e97b48cd5e7825d07d
+SHA1: 86403a70b1881442523fa2c18382976f7bb91754
+SHA256: a31d6c5f1ef019d1e958a3e4441e9e21f468eff91412d3cf35e1edc1f3a59168
+SHA512: 1317645d3edc076bf029a7e03de618ab7df7c05ba88d90add2ca3cbf4c25b4316fc98d4f51525fa02a5af036cfa838b23554a2a721e111be091b8e6f5172fc76
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J extra applications
+ Applications ported from GNUstep Desktop (gs-desktop) with Japanese 
+ localization, WebBrowser, and the Firefox.app, Chromium.app and 
+ VirtManager.app wrappers.
+
+Package: nextspace-j-extra
+Architecture: amd64
+Version: 20261226.0155+g3ce7bcc3~deb13
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 34036
+Depends: nextspace-j (= 20261226.0155+g3ce7bcc3~deb13), avahi-utils, chromium, curl, dict-freedict-eng-jpn, dict-freedict-jpn-eng, dict-gcide, dict-wn, ffmpeg, firefox-esr, fontconfig, freerdp3-x11, libc6, libfontconfig1, libfreetype6, libgcc-s1, libglib2.0-0t64, libsdl2-2.0-0, libssl3t64, libstdc++6, libvncclient1, libx11-6, libxml2, libxrender1, libxss1, mpv, poppler-utils, python3, rclone, recollcmd, sane-utils, scrot, slop, unrtf, vlc-bin, vlc-plugin-base, vlc-plugin-video-output, xdotool, zlib1g
+Filename: pool/trixie/main/n/nextspace-j-extra/nextspace-j-extra_20261226.0155+g3ce7bcc3~deb13_amd64.deb
+Size: 9156360
+MD5sum: c22c7b4b4aa4e17dbf44f3f82f08dba0
+SHA1: bceb46236ff7e8861f74081284cfa54bff09ac2a
+SHA256: 99ada540d58ce9a60361a832646bfa6d51c9bce9788e4be25ef8714c4e595da4
+SHA512: 17d88e429b2df4ae1ce99bc0384c020d26bf41493e8b1daad657c140263f5790c0f3506b78e88be3399ec189da655ec3e33ece37291d460552c4b47556671572
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J extra applications
+ Applications ported from GNUstep Desktop (gs-desktop) with Japanese 
+ localization, WebBrowser, and the Firefox.app, Chromium.app and 
+ VirtManager.app wrappers.
+
+Package: nextspace-j-input
+Architecture: amd64
+Version: 20261221.2224+gb93e818a~deb13
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 64096
+Depends: nextspace-j-core (= 20261221.2224+gb93e818a~deb13), python3, libc6, libcairo2, libgcc-s1, libglib2.0-0t64, libgtk-3-0t64, libpango-1.0-0, libpangocairo-1.0-0, libstdc++6, libx11-6, libxcb-imdkit1, libxcb-res0, libxcb-xkb1, libxcb1, libxkbcommon-x11-0, libxkbcommon0
+Filename: pool/trixie/main/n/nextspace-j-input/nextspace-j-input_20261221.2224+gb93e818a~deb13_amd64.deb
+Size: 37202684
+MD5sum: 7ab65815b65a3d4dce2d2fbe5ab0531f
+SHA1: dc0f114430da63e626746924c0c9cac383305454
+SHA256: 3b2dcf23ab5a0691966f21b6c5bf2efaee4ae896ebc7fce5eb12bfa0336b8d08
+SHA512: 2775d1edbe85f0742bbe1a493889948603ee72c342c661e57ecb1af71458ff3bf94d84b37ca6773aa13cbc1622b72590cbdc57cb257419a42451b5de86643ec0
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J Japanese input (Mozc, Mozlumi)
+ NBInputMethod: Japanese input in GNUstep, GTK 3/4, Qt 5/6 and XIM 
+ applications (xterm, Emacs, Tk, Java, GTK 2, the dockapps) without 
+ fcitx5. Its conversion engines are Mozc 3.33 and Mozlumi (Mozc with 
+ romaji typo fixes and a larger dictionary), chosen in the tray or in 
+ Preferences (Japanese Input, also the keys, the user dictionary and the 
+ applications left out); only the one in use runs. See 
+ /usr/share/doc/nextspace-j-input for the licenses of their dictionaries.
+
+Package: nextspace-j-input
+Architecture: amd64
+Version: 20261226.0155+g3ce7bcc3~deb13
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 64100
+Depends: nextspace-j-core (= 20261226.0155+g3ce7bcc3~deb13), python3, libc6, libcairo2, libgcc-s1, libglib2.0-0t64, libgtk-3-0t64, libpango-1.0-0, libpangocairo-1.0-0, libstdc++6, libx11-6, libxcb-imdkit1, libxcb-res0, libxcb-xkb1, libxcb1, libxkbcommon-x11-0, libxkbcommon0
+Filename: pool/trixie/main/n/nextspace-j-input/nextspace-j-input_20261226.0155+g3ce7bcc3~deb13_amd64.deb
+Size: 37200724
+MD5sum: 6289072abf4f6068e574bd29cc637287
+SHA1: 6b6c80f59d221d72cfa28be629ef8adfb3c0c07a
+SHA256: 7e6e7c02f2d290c3b429a11b725ba4ad2754d22e7e4617e33c644c9fce1c805c
+SHA512: 798317edd6b9f6d46f9987bdad302e1741e33aa0c4b3a60690dd733cfc3bacbf35b967efbf5b40844bbcf76949f75b3b2295378e4edf3832f11ad1342b87d156
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J Japanese input (Mozc, Mozlumi)
+ NBInputMethod: Japanese input in GNUstep, GTK 3/4, Qt 5/6 and XIM 
+ applications (xterm, Emacs, Tk, Java, GTK 2, the dockapps) without 
+ fcitx5. Its conversion engines are Mozc 3.33 and Mozlumi (Mozc with 
+ romaji typo fixes and a larger dictionary), chosen in the tray or in 
+ Preferences (Japanese Input, also the keys, the user dictionary and the 
+ applications left out); only the one in use runs. See 
+ /usr/share/doc/nextspace-j-input for the licenses of their dictionaries.
+
+Package: nextspace-j-ja
+Architecture: amd64
+Version: 20261221.2224+gb93e818a~deb13
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 648
+Depends: nextspace-j-core (= 20261221.2224+gb93e818a~deb13), python3, unattended-upgrades, libcap2-bin, nextspace-j-input (= 20261221.2224+gb93e818a~deb13), bluez, fontconfig, fonts-noto-cjk, fonts-noto-cjk-extra, fonts-noto-color-emoji, fonts-vlgothic, gir1.2-gtk-3.0, libc6, libcairo2, libgcc-s1, libglib2.0-0t64, libgtk-3-0t64, libjson-glib-1.0-0, libnm0, libpango-1.0-0, libpangocairo-1.0-0, libpulse-mainloop-glib0, libpulse0, libqt6core6t64, libqt6gui6, libqt6widgets6, libstdc++6, libx11-6, libxres1, network-manager, polkitd, pulseaudio-module-bluetooth, pulseaudio-utils, python3-gi, task-japanese, wireless-regdb, wmsystemtray, wpasupplicant
+Filename: pool/trixie/main/n/nextspace-j-ja/nextspace-j-ja_20261221.2224+gb93e818a~deb13_amd64.deb
+Size: 82852
+MD5sum: 747e25a9c6aad34f15af5a4a21a08a66
+SHA1: 8c840ffc6ad32c5ae6861b2b4041171258ce46f6
+SHA256: 41c16b223bec868f4f7def339b8cc4f52211100b5ee4af2c4fa65f3529819fc3
+SHA512: 2ee36d45b1e7b010993dce2fb98b48e7e5cef556e3217f00a0ef0a862c4d4a3c3d0171e8d52a31747bfb0a217fb1fa0e7983da7c36a07f7db3b5f251697acf9b
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J Japanese environment
+ Session scripts and the first login settings of NEXTSPACE-J: Japanese 
+ UI and fonts, Japanese input in GNUstep, GTK, Qt and XIM applications 
+ with Mozc or Mozlumi, a Qt style in NEXTSPACE's look, input mode, 
+ volume, network and Bluetooth in the Dock, NetworkManager for the 
+ network, BlueZ for Bluetooth, fontconfig fonts for NEXTSPACE, time zone 
+ changes from Preferences, automatic security updates.
+
+Package: nextspace-j-ja
+Architecture: amd64
+Version: 20261226.0155+g3ce7bcc3~deb13
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 684
+Depends: nextspace-j-core (= 20261226.0155+g3ce7bcc3~deb13), python3, unattended-upgrades, libcap2-bin, nextspace-j-input (= 20261226.0155+g3ce7bcc3~deb13), bluez, fontconfig, fonts-noto-cjk, fonts-noto-cjk-extra, fonts-noto-color-emoji, fonts-vlgothic, gir1.2-gtk-3.0, libc6, libcairo2, libgcc-s1, libglib2.0-0t64, libgtk-3-0t64, libjson-glib-1.0-0, libnm0, libpango-1.0-0, libpangocairo-1.0-0, libpulse-mainloop-glib0, libpulse0, libqt6core6t64, libqt6gui6, libqt6widgets6, libstdc++6, libx11-6, libxres1, network-manager, polkitd, pulseaudio-module-bluetooth, pulseaudio-utils, python3-gi, task-japanese, wireless-regdb, wmsystemtray, wpasupplicant
+Filename: pool/trixie/main/n/nextspace-j-ja/nextspace-j-ja_20261226.0155+g3ce7bcc3~deb13_amd64.deb
+Size: 85284
+MD5sum: 9a85973933af65ddfe55b6e44aea92e0
+SHA1: 9a941f95466d18f08160a065df937dd7ff36be65
+SHA256: 3f4c88f9a93e68e1fb226f075f55d175466f5a84fd9634c3be1f38fe751c1ed8
+SHA512: cae90065e93a0ba0d47cf04f4a1b50f7572117073ff988cb5ee3b7f41bd340286eb02748bb9067ebb98f58489babba661d800f50c260a3d62f26a0b425a9d790
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J Japanese environment
+ Session scripts and the first login settings of NEXTSPACE-J: Japanese 
+ UI and fonts, Japanese input in GNUstep, GTK, Qt and XIM applications 
+ with Mozc or Mozlumi, a Qt style in NEXTSPACE's look, input mode, 
+ volume, network and Bluetooth in the Dock, NetworkManager for the 
+ network, BlueZ for Bluetooth, fontconfig fonts for NEXTSPACE, time zone 
+ changes from Preferences, automatic security updates.
+
+Package: nextspace-j
+Architecture: amd64
+Version: 20261221.2224+gb93e818a~deb13
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 61000
+Depends: nextspace-j-core (= 20261221.2224+gb93e818a~deb13), nextspace-j-ja (= 20261221.2224+gb93e818a~deb13), dbus, dosfstools, e2fsprogs, exfatprogs, fontconfig, lhasa, libbsd0, libc6, libdbus-1-3, libexif12, libfontconfig1, libgcc-s1, libglib2.0-0t64, libglib2.0-bin, libmagic1t64, libpam0g, libpolkit-gobject-1-0, libpulse0, libudisks2-0, libupower-glib3, libx11-6, libxcomposite1, libxcursor1, libxdamage1, libxext6, libxfixes3, libxft2, libxinerama1, libxkbfile1, libxrandr2, libxrender1, libxss1, pulseaudio, udisks2, unzip, upower, x11-xkb-utils, x11-xserver-utils, xfonts-100dpi, xfonts-base, xfonts-mplus, xserver-xorg-core, xserver-xorg-input-evdev, xserver-xorg-input-synaptics, xserver-xorg-video-intel, xserver-xorg-video-vmware, zip
+Filename: pool/trixie/main/n/nextspace-j/nextspace-j_20261221.2224+gb93e818a~deb13_amd64.deb
+Size: 16811900
+MD5sum: 02902e6a2cb4e084afdb96be9fc299b0
+SHA1: b571ee1286d3cf488c1be0d97f3db2f39c27ee38
+SHA256: 3e5dfd8031134f17a45a30001b61c8a67d0af66107199f2bc4fdf3c165b6a3b4
+SHA512: bfcbb350742609c24474e57a51606e9848fcd22763ec13f0124693f843b2fe41674e6df5bed19efd183c6a39d8409ca9989955b1129bcffd5d9737e82b28d7f1
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J desktop: frameworks and applications
+ Login window, Workspace (file viewer, Dock and window manager), 
+ Preferences, Terminal, TextEdit and the other NEXTSPACE applications, 
+ with Japanese localization.
+
+Package: nextspace-j
+Architecture: amd64
+Version: 20261226.0155+g3ce7bcc3~deb13
+Priority: optional
+Section: x11
+Maintainer: NEXTSPACE-J <https://github.com/wainohito/nextspace-j>
+Installed-Size: 61004
+Depends: nextspace-j-core (= 20261226.0155+g3ce7bcc3~deb13), nextspace-j-ja (= 20261226.0155+g3ce7bcc3~deb13), dbus, dosfstools, e2fsprogs, exfatprogs, fontconfig, lhasa, libbsd0, libc6, libdbus-1-3, libexif12, libfontconfig1, libgcc-s1, libglib2.0-0t64, libglib2.0-bin, libmagic1t64, libpam0g, libpolkit-gobject-1-0, libpulse0, libudisks2-0, libupower-glib3, libx11-6, libxcomposite1, libxcursor1, libxdamage1, libxext6, libxfixes3, libxft2, libxinerama1, libxkbfile1, libxrandr2, libxrender1, libxss1, pulseaudio, udisks2, unzip, upower, x11-xkb-utils, x11-xserver-utils, xfonts-100dpi, xfonts-base, xfonts-mplus, xserver-xorg-core, xserver-xorg-input-evdev, xserver-xorg-input-synaptics, xserver-xorg-video-intel, xserver-xorg-video-vmware, zip
+Filename: pool/trixie/main/n/nextspace-j/nextspace-j_20261226.0155+g3ce7bcc3~deb13_amd64.deb
+Size: 16815488
+MD5sum: 045dae913815f838edfece95bcb8e479
+SHA1: b31dc10651b0d7fe3dd15dd88c0b58f889adb6a4
+SHA256: 4e3f33a331ff8a155acf1079923db41911b5053a2afa987f0be5b0ab4efa422d
+SHA512: ffa535e24789a3aa13a14bba9ddfc3e117a3de012392e1f1da547ba8020de4a169097cae7195129de5cc03a86cd43000f5aa866c9c7f723f618f395e674689c2
+Homepage: https://github.com/wainohito/nextspace-j
+Description: NEXTSPACE-J desktop: frameworks and applications
+ Login window, Workspace (file viewer, Dock and window manager), 
+ Preferences, Terminal, TextEdit and the other NEXTSPACE applications, 
+ with Japanese localization.
+
+Package: olaireky-gnustep
+Architecture: amd64
+Version: 0.1.2+gs1.31~deb13
+Priority: optional
+Section: net
+Maintainer: wainohito <340108597+wainohito@users.noreply.github.com>
+Installed-Size: 174
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.26.0), nextspace-j-core (>= 20261219.0215+gddf500ee~deb13), nextspace-j-gnustep-base-1.31, whitegate (>= 0.3.0~)
+Filename: pool/trixie/main/n/olaireky-gnustep/olaireky-gnustep_0.1.2+gs1.31~deb13_amd64.deb
+Size: 58688
+MD5sum: 54ce3b9645acd8f1db10a957c2721dc1
+SHA1: 68ea6d352fc7d49ea3e6517afefee12c4ffc8be0
+SHA256: 8ee5df8f750ab9816ed96ed60fbe93c7f501bc570a925d08f316ff9636bb83ec
+SHA512: 61799798ef00f2b7c91c80547021c6ff7b21a4e3511c6297f7eb5883d57c2a64a2b5725ec2416a615c9dc36007ee8ab2d12b192cd16851ea6afdeca8995b7f2a
+Description: which app sent and received how much, and with whom - GNUstep app
+ Olaireky.app for NEXTSPACE / NextSpace-J and other GNUstep desktops shows,
+ over the last hour, day, week or month, how much each program received and
+ sent, and with which other ends (or, by other end, which programs).
+ .
+ The record is kept by whitegated, WhiteGate's service; Olaireky only reads
+ it over D-Bus while its window is open.
+
+Package: olaireky-nextspace
+Architecture: amd64
+Version: 0.1.2+gs1.31~deb13
+Priority: optional
+Section: net
+Source: olaireky-gnustep
+Maintainer: wainohito <340108597+wainohito@users.noreply.github.com>
+Installed-Size: 174
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.26.0), nextspace-j-core (>= 20261219.0424+g497e494e~deb13), nextspace-j-gnustep-base-1.31, whitegate (>= 0.3.0~)
+Replaces: olaireky-gnustep
+Filename: pool/trixie/main/n/olaireky-nextspace/olaireky-nextspace_0.1.2+gs1.31~deb13_amd64.deb
+Size: 58776
+MD5sum: ed440259ad0faf9a4dd4654c5d2338bd
+SHA1: 4dd6a51ac28bf34a977fdbd5a8c4eb81b38a15e7
+SHA256: 28d8a734bb2b26cd1988b60a78e115e5c25d69f3ff4c91ca9171038d53c4979c
+SHA512: f2c7a062bee4a1441c26e2d2a90205133ee71b0edf15e1984b6320334da22264eceddb114e92d94667cdbcc5a9eaf727a9ae2924e25ba46531ac99a69e81873a
+Description: which app sent and received how much, and with whom - GNUstep app
+ Olaireky.app for NEXTSPACE / NextSpace-J and other GNUstep desktops shows,
+ over the last hour, day, week or month, how much each program received and
+ sent, and with which other ends (or, by other end, which programs).
+ .
+ The record is kept by whitegated, WhiteGate's service; Olaireky only reads
+ it over D-Bus while its window is open.
+
+Package: whitegate
+Architecture: amd64
+Version: 0.3.2~deb13
+Priority: optional
+Section: net
+Maintainer: wainohito <340108597+wainohito@users.noreply.github.com>
+Installed-Size: 883
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.76.0), libjson-glib-1.0-0 (>= 1.5.2), libmnl0 (>= 1.0.3-4~), libnetfilter-conntrack3 (>= 1.0.1), libnetfilter-log1 (>= 0.0.13), libnetfilter-queue1 (>= 1.0.3), libnftables1 (>= 1.0.2), libpsl5t64 (>= 0.16.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6widgets6 (>= 6.3.0), libsoup-3.0-0 (>= 3.0.3), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 14), nftables, dbus, glib-networking, ca-certificates
+Filename: pool/trixie/main/n/whitegate/whitegate_0.3.2~deb13_amd64.deb
+Size: 399192
+MD5sum: 4b3f1c51f2aef1816576e0e2f46e2cd7
+SHA1: 49941856f46450c5b77d3af051b7b5041e3c1441
+SHA256: fd2719e9b2c96792808c034e6c694e279515d298afb17a8015d4fc10f68d726b
+SHA512: fd4de1d7680ed2f0d1833d90c65fc67a6657da26727bc2f013f0e0d2d676075b64751d36abb225f2da4f31f1e57369fd3ab76eeb1de737da89639d9723f9986f
+Description: personal firewall that allows only what you choose
+ WhiteGate shows which programs talk to the Internet, the local network or
+ nobody, and which services wait for connections from other computers, in
+ plain words. A program reaches the network only once it is allowed: a
+ new one is asked about first, in a dialog that says which app wants to
+ reach where. Log mode only records connections, so the rules can be made
+ from what the computer actually does.
+
+Package: whitegate
+Architecture: amd64
+Version: 0.3.3~deb13
+Priority: optional
+Section: net
+Maintainer: wainohito <340108597+wainohito@users.noreply.github.com>
+Installed-Size: 883
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.76.0), libjson-glib-1.0-0 (>= 1.5.2), libmnl0 (>= 1.0.3-4~), libnetfilter-conntrack3 (>= 1.0.1), libnetfilter-log1 (>= 0.0.13), libnetfilter-queue1 (>= 1.0.3), libnftables1 (>= 1.0.2), libpsl5t64 (>= 0.16.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6widgets6 (>= 6.3.0), libsoup-3.0-0 (>= 3.0.3), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 14), nftables, dbus, glib-networking, ca-certificates
+Filename: pool/trixie/main/n/whitegate/whitegate_0.3.3~deb13_amd64.deb
+Size: 400596
+MD5sum: e64a071db59c68ef57f5829c6693ef47
+SHA1: 6daf76badc2884172ab1a59ead834ae125017792
+SHA256: 049a9332d4e50747fd172851b657cab1222886611668371740de45c6d9191ceb
+SHA512: b87015fe64c0d11ffc37e16b0be45880760f1bbfbb9450c42f9a370ad37fbf5f9e5e54fb572384677f1b50fd9719f8756c640a27c45c37a0041b5e950e26794b
+Description: personal firewall that allows only what you choose
+ WhiteGate shows which programs talk to the Internet, the local network or
+ nobody, and which services wait for connections from other computers, in
+ plain words. A program reaches the network only once it is allowed: a
+ new one is asked about first, in a dialog that says which app wants to
+ reach where. Log mode only records connections, so the rules can be made
+ from what the computer actually does.
+
